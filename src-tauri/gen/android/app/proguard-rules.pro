@@ -22,3 +22,6 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+
+# WorkManager makes its Room database by reflection; R8 from AGP 9 drops that constructor otherwise.
+-keep class * extends androidx.room.RoomDatabase { <init>(); }
