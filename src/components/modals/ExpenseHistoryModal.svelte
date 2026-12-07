@@ -112,9 +112,9 @@
                 <div class="space-y-2 rounded-xl border p-3 text-sm">
                   <div class="flex items-center justify-between gap-2">
                     <span class="font-medium">{formatDateTime(entry.edited_at)}</span>
-                    <Badge variant="outline"
-                      >{t("history.revision", historyEntries.length - idx)}</Badge
-                    >
+                    <Badge variant="outline">
+                      {t("history.revision", historyEntries.length - idx)}
+                    </Badge>
                   </div>
                   <p>{summaryText(entry.summary)}</p>
                   <dl

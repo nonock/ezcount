@@ -23,6 +23,6 @@
 </script>
 
 <!-- The cents are smaller, so the eye lands on the whole amount first. -->
-<span class={cn("whitespace-nowrap tabular-nums", color, className)}
-  >{parts.before}<span class="text-[0.8em]">{parts.cents}</span>{parts.after}</span
->
+<span class={cn("whitespace-nowrap tabular-nums", color, className)}>
+  {parts.before}<span class="text-[0.8em]">{parts.cents}</span>{parts.after}
+</span>

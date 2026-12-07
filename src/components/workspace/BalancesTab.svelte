@@ -22,13 +22,13 @@
 <div class="space-y-3">
   <div class="flex items-center gap-1">
     <h2 class="text-base font-semibold">{t("balances.heading")}</h2>
-    <HelpPopover title={t("balances.help")}
-      >{t("balances.helpPositive")}<span class="font-medium text-positive"
-        >{t("balances.green")}</span
-      >{t("balances.helpPositiveEnd")}<span class="font-medium text-negative"
-        >{t("balances.red")}</span
-      >{t("balances.helpNegativeEnd")}</HelpPopover
-    >
+    <HelpPopover title={t("balances.help")}>
+      {t("balances.helpPositive")}<span class="font-medium text-positive">
+        {t("balances.green")}
+      </span>{t("balances.helpPositiveEnd")}<span class="font-medium text-negative">
+        {t("balances.red")}
+      </span>{t("balances.helpNegativeEnd")}
+    </HelpPopover>
   </div>
 
   <ul class="grid grid-cols-1 gap-3 md:grid-cols-2">
