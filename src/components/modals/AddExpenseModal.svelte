@@ -172,9 +172,9 @@
             {/if}
 
             <Field.Field>
-              <Field.Label id="label-expense-date" for="input-expense-date"
-                >{t("common.date")}</Field.Label
-              >
+              <Field.Label id="label-expense-date" for="input-expense-date">
+                {t("common.date")}
+              </Field.Label>
               <DatePicker
                 id="input-expense-date"
                 labelId="label-expense-date"

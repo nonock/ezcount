@@ -68,9 +68,9 @@
       {#if archived}
         <Badge variant="secondary">{t("archive.badge")}</Badge>
       {/if}
-      <Badge variant="soft" class={group.image ? "max-sm:hidden lg:hidden" : "lg:hidden"}
-        >{group.currency}</Badge
-      >
+      <Badge variant="soft" class={group.image ? "max-sm:hidden lg:hidden" : "lg:hidden"}>
+        {group.currency}
+      </Badge>
     </div>
     <Card.Description>
       {t("group.summary", activeParticipants.length)}

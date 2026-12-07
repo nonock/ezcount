@@ -102,8 +102,9 @@
                     </span>
                   {/if}
                   <span class="truncate">{categoryName(row.key)}</span>
-                  <span class="text-xs text-muted-foreground">{t("stats.expenses", row.count)}</span
-                  >
+                  <span class="text-xs text-muted-foreground">
+                    {t("stats.expenses", row.count)}
+                  </span>
                 </span>
                 <span class="shrink-0 whitespace-nowrap">
                   <Amount cents={row.cents} currency={group.currency} />

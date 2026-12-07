@@ -55,9 +55,9 @@
 <Dialog.Root bind:open>
   <Dialog.Content class="sm:max-w-md">
     <Dialog.Header>
-      <Dialog.Title
-        >{member ? t("group.renameMember", member.name) : t("member.addTitle")}</Dialog.Title
-      >
+      <Dialog.Title>
+        {member ? t("group.renameMember", member.name) : t("member.addTitle")}
+      </Dialog.Title>
       <Dialog.Description>
         {member ? t("member.renameIntro") : t("member.addIntro")}
       </Dialog.Description>

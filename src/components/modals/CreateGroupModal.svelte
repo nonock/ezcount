@@ -126,9 +126,9 @@
                     : t("create.participant", idx + 1)}
                 />
                 {#if p.id === SELF_ID}
-                  <span class="w-9 shrink-0 text-center text-xs text-muted-foreground"
-                    >{t("common.you")}</span
-                  >
+                  <span class="w-9 shrink-0 text-center text-xs text-muted-foreground">
+                    {t("common.you")}
+                  </span>
                 {:else}
                   <Button
                     variant="ghost"

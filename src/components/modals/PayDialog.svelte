@@ -88,9 +88,9 @@
         </dd>
         <dt class="text-muted-foreground">{t("pay.iban")}</dt>
         <dd class="flex items-center justify-end gap-1">
-          <span class="font-mono text-xs break-all" data-testid="transfer-iban"
-            >{formatIban(iban)}</span
-          >
+          <span class="font-mono text-xs break-all" data-testid="transfer-iban">
+            {formatIban(iban)}
+          </span>
           <Button variant="ghost" size="icon-sm" onclick={copyIban} aria-label={t("pay.copy")}>
             <CopyIcon />
           </Button>
